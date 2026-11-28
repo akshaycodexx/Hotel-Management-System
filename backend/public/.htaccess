@@ -1,0 +1,45 @@
+# ═══════════════════════════════════════════════════════════
+# Restaurant Management System (RMS) — Backend PHP API
+# Route all API requests through public/index.php
+# ═══════════════════════════════════════════════════════════
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Pass JWT Authorization & Customer X-Session-Token headers cleanly to PHP (Apache/FastCGI)
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    RewriteCond %{HTTP:X-Session-Token} .
+    RewriteRule .* - [E=HTTP_X_SESSION_TOKEN:%{HTTP:X-Session-Token}]
+
+    # Redirect trailing slashes on GET requests only (never break POST/PUT/PATCH bodies)
+    RewriteCond %{REQUEST_METHOD} =GET
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)/$ /$1 [L,R=301]
+
+    # Route all non-file requests to index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+# Disable directory listing
+Options -Indexes
+
+# Deny access to hidden/dotfiles (.env, .git, .htaccess)
+<FilesMatch "^\.">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Defense-in-depth security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+</IfModule>

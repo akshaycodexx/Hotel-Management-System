@@ -1,0 +1,55 @@
+version: "3.9"
+
+services:
+  # ─── Microsoft SQL Server 2022 ─────────────────────────────
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: restaurant_sqlserver
+    restart: unless-stopped
+    hostname: sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "RestaurantMS@2024!"
+      MSSQL_PID: "Developer"
+      MSSQL_COLLATION: "SQL_Latin1_General_CP1_CI_AS"
+      MSSQL_TCP_PORT: "1433"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+      - ../:/sql-scripts:ro
+      - ./init:/init:ro
+    networks:
+      - restaurant_net
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P 'RestaurantMS@2024!' -C -Q 'SELECT 1' || exit 1",
+        ]
+      interval: 15s
+      timeout: 10s
+      retries: 15
+      start_period: 45s
+
+  # ─── Database Initialization Runner ────────────────────────
+  db_init:
+    image: mcr.microsoft.com/mssql-tools
+    container_name: restaurant_db_init
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    volumes:
+      - ../:/sql-scripts:ro
+      - ./init:/init:ro
+    entrypoint: ["/bin/bash", "/init/setup.sh"]
+    networks:
+      - restaurant_net
+
+volumes:
+  sqlserver_data:
+    driver: local
+
+networks:
+  restaurant_net:
+    driver: bridge

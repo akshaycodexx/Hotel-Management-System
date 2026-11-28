@@ -1,0 +1,26 @@
+{
+  "appId": "com.restaurant.dining-system",
+  "productName": "Restaurant Dining System",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "win": {
+    "target": "nsis",
+    "icon": "public/favicon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "installerIcon": "public/favicon.ico"
+  },
+   "mac": {
+    "target": "dmg",
+    "icon": "public/assets/logo.png"
+  },
+  "linux": {
+    "target": "AppImage"
+  }
+}

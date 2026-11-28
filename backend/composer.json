@@ -1,0 +1,40 @@
+{
+    "name": "restaurant/backend",
+    "description": "Restaurant Management System - PHP Backend API",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2.12",
+        "ext-pdo": "*",
+        "ext-pdo_sqlsrv": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "ext-curl": "*",
+        "firebase/php-jwt": "^7.0",
+        "vlucas/phpdotenv": "^5.6",
+        "monolog/monolog": "^3.8",
+        "ramsey/uuid": "^4.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "src/Helpers/functions.php",
+            "src/Helpers/constants.php"
+        ]
+    },
+    "scripts": {
+        "start": [
+            "Composer\\Config::disableProcessTimeout",
+            "php -S 0.0.0.0:8000 -t public"
+        ],
+        "test": "phpunit"
+    },
+    "config": {
+        "process-timeout": 0,
+        "sort-packages": true,
+        "optimize-autoloader": true
+    }
+}

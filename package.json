@@ -1,0 +1,10 @@
+{
+  "name": "restaurant-management-system",
+  "version": "1.0.0",
+  "description": "Restaurant Management System (RMS + BUSY Integration)",
+  "scripts": {
+    "start": "start_all.bat",
+    "dev": "start_all.bat"
+  }
+}
+

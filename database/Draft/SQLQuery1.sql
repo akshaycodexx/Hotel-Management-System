@@ -1,0 +1,6 @@
+USE RestaurantMS;
+
+DELETE FROM dbo.menu_items;
+DELETE FROM dbo.menu_categories;
+
+PRINT '✓ Cleaned';

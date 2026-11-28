@@ -1,0 +1,154 @@
+├── .env
+├── .gitignore
+├── electron-builder.json
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── public
+│   ├── favicon.svg
+│   └── icons.svg
+├── README.md
+├── src
+│   ├── api
+│   │   ├── authApi.ts
+│   │   ├── axios.ts
+│   │   ├── kitchenApi.ts
+│   │   ├── menuApi.ts
+│   │   ├── paymentApi.ts
+│   │   ├── reportApi.ts
+│   │   ├── roundApi.ts
+│   │   └── sessionApi.ts
+│   ├── App.tsx
+│   ├── assets
+│   │   ├── hero.png
+│   │   ├── react.svg
+│   │   └── vite.svg
+│   ├── components
+│   │   ├── accountant
+│   │   │   ├── ApprovalActions.tsx
+│   │   │   ├── PendingReviewList.tsx
+│   │   │   ├── RevenueWidget.tsx
+│   │   │   ├── ReviewCard.tsx
+│   │   │   └── SessionOverview.tsx
+│   │   ├── admin
+│   │   │   ├── ActiveSessions.tsx
+│   │   │   ├── AuditLog.tsx
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── MenuSync.tsx
+│   │   │   ├── ReportViewer.tsx
+│   │   │   ├── Settings.tsx
+│   │   │   ├── TableManager.tsx
+│   │   │   └── UserManager.tsx
+│   │   ├── common
+│   │   │   ├── Avatar.tsx
+│   │   │   ├── Badge.tsx
+│   │   │   ├── Button.tsx
+│   │   │   ├── Card.tsx
+│   │   │   ├── ConfirmDialog.tsx
+│   │   │   ├── Dropdown.tsx
+│   │   │   ├── EmptyState.tsx
+│   │   │   ├── Input.tsx
+│   │   │   ├── Modal.tsx
+│   │   │   ├── ProgressBar.tsx
+│   │   │   ├── SearchBar.tsx
+│   │   │   ├── Spinner.tsx
+│   │   │   ├── Tabs.tsx
+│   │   │   ├── Toast.tsx
+│   │   │   └── Tooltip.tsx
+│   │   ├── customer
+│   │   │   ├── BillView.tsx
+│   │   │   ├── CartItem.tsx
+│   │   │   ├── CartPanel.tsx
+│   │   │   ├── CustomerForm.tsx
+│   │   │   ├── FeedbackForm.tsx
+│   │   │   ├── MenuBrowser.tsx
+│   │   │   ├── MenuCard.tsx
+│   │   │   ├── MenuCategoryFilter.tsx
+│   │   │   ├── OrderTracker.tsx
+│   │   │   ├── RoundHistory.tsx
+│   │   │   ├── RoundSummary.tsx
+│   │   │   ├── SessionStatus.tsx
+│   │   │   └── TableDetector.tsx
+│   │   ├── kitchen
+│   │   │   ├── KitchenBoard.tsx
+│   │   │   ├── KitchenFilters.tsx
+│   │   │   ├── KitchenOrderCard.tsx
+│   │   │   ├── KitchenStats.tsx
+│   │   │   └── KitchenTimer.tsx
+│   │   └── payment
+│   │       ├── BillBreakdown.tsx
+│   │       ├── PaymentMethodSelector.tsx
+│   │       ├── PaymentPanel.tsx
+│   │       └── PaymentReceipt.tsx
+│   ├── context
+│   │   └── ThemeContext.tsx
+│   ├── hooks
+│   │   ├── useDiningSession.ts
+│   │   ├── useNotification.ts
+│   │   ├── usePolling.ts
+│   │   └── useTableDetection.ts
+│   ├── layouts
+│   │   ├── AccountantLayout.tsx
+│   │   ├── AdminLayout.tsx
+│   │   ├── CustomerLayout.tsx
+│   │   └── KitchenLayout.tsx
+│   ├── main
+│   │   ├── electron.ts
+│   │   └── preload.ts
+│   ├── main.tsx
+│   ├── pages
+│   │   ├── accountant
+│   │   │   ├── PaymentPage.tsx
+│   │   │   └── ReviewPage.tsx
+│   │   ├── admin
+│   │   │   ├── AuditPage.tsx
+│   │   │   ├── BusyConfigPage.tsx
+│   │   │   ├── DashboardPage.tsx
+│   │   │   ├── MenuManagementPage.tsx
+│   │   │   ├── ReportsPage.tsx
+│   │   │   ├── SessionsPage.tsx
+│   │   │   ├── SettingsPage.tsx
+│   │   │   ├── TablesPage.tsx
+│   │   │   └── UsersPage.tsx
+│   │   ├── auth
+│   │   │   └── LoginPage.tsx
+│   │   ├── customer
+│   │   │   ├── BillPage.tsx
+│   │   │   ├── CartPage.tsx
+│   │   │   ├── LandingPage.tsx
+│   │   │   ├── MenuPage.tsx
+│   │   │   └── TrackingPage.tsx
+│   │   ├── kitchen
+│   │   │   └── KitchenDisplayPage.tsx
+│   │   └── NotFoundPage.tsx
+│   ├── store
+│   │   ├── hooks.ts
+│   │   ├── index.ts
+│   │   └── slices
+│   │       ├── authSlice.ts
+│   │       ├── cartSlice.ts
+│   │       ├── kitchenSlice.ts
+│   │       ├── menuSlice.ts
+│   │       ├── notificationSlice.ts
+│   │       ├── sessionSlice.ts
+│   │       └── uiSlice.ts
+│   ├── styles
+│   │   └── index.css
+│   ├── types
+│   │   ├── auth.ts
+│   │   ├── index.ts
+│   │   ├── kitchen.ts
+│   │   ├── menu.ts
+│   │   ├── payment.ts
+│   │   ├── round.ts
+│   │   └── session.ts
+│   └── utils
+│       ├── constants.ts
+│       ├── formatters.ts
+│       ├── helpers.ts
+│       └── validators.ts
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts

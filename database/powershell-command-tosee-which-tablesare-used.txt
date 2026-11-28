@@ -1,0 +1,13 @@
+$tables = @(
+  "app_settings","audit_logs","busy_customers","busy_inbound_queue",
+  "busy_sync_log","busy_sync_queue","busy_xml_files","dining_sessions",
+  "menu_categories","menu_items","notifications","order_rounds",
+  "payment_records","round_items","tables","users"
+)
+
+$files = Get-ChildItem -Path "backend\src" -Recurse -Filter *.php
+
+foreach ($t in $tables) {
+    $matches = $files | Select-String -Pattern $t -SimpleMatch
+    Write-Host "$t -> $($matches.Count) matches"
+}

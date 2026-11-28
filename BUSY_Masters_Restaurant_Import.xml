@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="iso8859-1"?>
+<BusyData FinYear="01-04-2026">
+  <ItemGroups>
+    <ItemGroup>
+      <Name>Biryani</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>10</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Chicken</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>11</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Curries</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>12</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Drinks</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>13</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Snacks</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>14</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Pizza</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>15</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Chinese</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>16</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Tandoori</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>17</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Kabab</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>18</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Roti</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>19</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Ice Cream</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>20</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Desserts</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>21</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Starters</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>22</tmpCode>
+    </ItemGroup>
+    <ItemGroup>
+      <Name>Others</Name>
+      <ParentGroupName>General</ParentGroupName>
+      <PrimaryGroup>False</PrimaryGroup>
+      <tmpCode>23</tmpCode>
+    </ItemGroup>
+  </ItemGroups>
+  <Units>
+    <Unit>
+      <Name>Pcs.</Name>
+      <PrintName>Pcs.</PrintName>
+      <tmpCode>100</tmpCode>
+    </Unit>
+    <Unit>
+      <Name>Kgs.</Name>
+      <PrintName>Kgs.</PrintName>
+      <tmpCode>101</tmpCode>
+    </Unit>
+    <Unit>
+      <Name>Plate</Name>
+      <PrintName>Plate</PrintName>
+      <tmpCode>102</tmpCode>
+    </Unit>
+    <Unit>
+      <Name>Glass</Name>
+      <PrintName>Glass</PrintName>
+      <tmpCode>103</tmpCode>
+    </Unit>
+    <Unit>
+      <Name>Cup</Name>
+      <PrintName>Cup</PrintName>
+      <tmpCode>104</tmpCode>
+    </Unit>
+  </Units>
+  <Items>
+    <Item>
+      <Name>Chicken Dum Biryani</Name>
+      <PrintName>Chicken Dum Biryani</PrintName>
+      <ParentGroup>Biryani</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>220.00</SalePriceDU>
+      <PurcPrice>150.00</PurcPrice>
+      <MRP>250.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3000</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Biryani (Half Plate)</Name>
+      <PrintName>Chicken Biryani (Half Plate)</PrintName>
+      <ParentGroup>Biryani</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>120.00</SalePriceDU>
+      <PurcPrice>80.00</PurcPrice>
+      <MRP>130.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3001</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Biryani (Full Plate)</Name>
+      <PrintName>Chicken Biryani (Full Plate)</PrintName>
+      <ParentGroup>Biryani</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>220.00</SalePriceDU>
+      <PurcPrice>150.00</PurcPrice>
+      <MRP>250.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3002</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Biryani (Family Pack)</Name>
+      <PrintName>Chicken Biryani (Family Pack)</PrintName>
+      <ParentGroup>Biryani</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>399.00</SalePriceDU>
+      <PurcPrice>280.00</PurcPrice>
+      <MRP>450.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3003</tmpCode>
+    </Item>
+    <Item>
+      <Name>Mutton Biryani</Name>
+      <PrintName>Mutton Biryani</PrintName>
+      <ParentGroup>Biryani</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>480.00</SalePriceDU>
+      <PurcPrice>350.00</PurcPrice>
+      <MRP>520.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3004</tmpCode>
+    </Item>
+    <Item>
+      <Name>Mutton Biryani (Half Plate)</Name>
+      <PrintName>Mutton Biryani (Half Plate)</PrintName>
+      <ParentGroup>Biryani</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>280.00</SalePriceDU>
+      <PurcPrice>200.00</PurcPrice>
+      <MRP>300.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3005</tmpCode>
+    </Item>
+    <Item>
+      <Name>Egg Biryani</Name>
+      <PrintName>Egg Biryani</PrintName>
+      <ParentGroup>Biryani</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>140.00</SalePriceDU>
+      <PurcPrice>90.00</PurcPrice>
+      <MRP>160.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3006</tmpCode>
+    </Item>
+    <Item>
+      <Name>Veg Biryani</Name>
+      <PrintName>Veg Biryani</PrintName>
+      <ParentGroup>Biryani</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>110.00</SalePriceDU>
+      <PurcPrice>70.00</PurcPrice>
+      <MRP>130.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3007</tmpCode>
+    </Item>
+    <Item>
+      <Name>CHICKEN</Name>
+      <PrintName>CHICKEN</PrintName>
+      <ParentGroup>Chicken</ParentGroup>
+      <MainUnit>Kgs.</MainUnit>
+      <SalePriceDU>250.00</SalePriceDU>
+      <PurcPrice>250.00</PurcPrice>
+      <MRP>260.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3008</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Fry</Name>
+      <PrintName>Chicken Fry</PrintName>
+      <ParentGroup>Chicken</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>240.00</SalePriceDU>
+      <PurcPrice>160.00</PurcPrice>
+      <MRP>260.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3009</tmpCode>
+    </Item>
+    <Item>
+      <Name>Tandoori Chicken (Half)</Name>
+      <PrintName>Tandoori Chicken (Half)</PrintName>
+      <ParentGroup>Tandoori</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>220.00</SalePriceDU>
+      <PurcPrice>150.00</PurcPrice>
+      <MRP>240.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3010</tmpCode>
+    </Item>
+    <Item>
+      <Name>Tandoori Chicken (Full)</Name>
+      <PrintName>Tandoori Chicken (Full)</PrintName>
+      <ParentGroup>Tandoori</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>390.00</SalePriceDU>
+      <PurcPrice>270.00</PurcPrice>
+      <MRP>420.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3011</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Tikka</Name>
+      <PrintName>Chicken Tikka</PrintName>
+      <ParentGroup>Tandoori</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>320.00</SalePriceDU>
+      <PurcPrice>220.00</PurcPrice>
+      <MRP>350.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3012</tmpCode>
+    </Item>
+    <Item>
+      <Name>Paneer Tikka</Name>
+      <PrintName>Paneer Tikka</PrintName>
+      <ParentGroup>Starters</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>280.00</SalePriceDU>
+      <PurcPrice>180.00</PurcPrice>
+      <MRP>300.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3013</tmpCode>
+    </Item>
+    <Item>
+      <Name>Veg Spring Roll</Name>
+      <PrintName>Veg Spring Roll</PrintName>
+      <ParentGroup>Starters</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>180.00</SalePriceDU>
+      <PurcPrice>110.00</PurcPrice>
+      <MRP>200.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3014</tmpCode>
+    </Item>
+    <Item>
+      <Name>Seekh Kabab</Name>
+      <PrintName>Seekh Kabab</PrintName>
+      <ParentGroup>Kabab</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>260.00</SalePriceDU>
+      <PurcPrice>170.00</PurcPrice>
+      <MRP>280.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3015</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Seekh Kabab</Name>
+      <PrintName>Chicken Seekh Kabab</PrintName>
+      <ParentGroup>Kabab</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>290.00</SalePriceDU>
+      <PurcPrice>190.00</PurcPrice>
+      <MRP>320.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3016</tmpCode>
+    </Item>
+    <Item>
+      <Name>Paneer Butter Masala</Name>
+      <PrintName>Paneer Butter Masala</PrintName>
+      <ParentGroup>Curries</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>240.00</SalePriceDU>
+      <PurcPrice>150.00</PurcPrice>
+      <MRP>260.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3017</tmpCode>
+    </Item>
+    <Item>
+      <Name>Dal Makhani</Name>
+      <PrintName>Dal Makhani</PrintName>
+      <ParentGroup>Curries</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>190.00</SalePriceDU>
+      <PurcPrice>110.00</PurcPrice>
+      <MRP>210.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3018</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Curry Gravy</Name>
+      <PrintName>Chicken Curry Gravy</PrintName>
+      <ParentGroup>Curries</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>260.00</SalePriceDU>
+      <PurcPrice>170.00</PurcPrice>
+      <MRP>290.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3019</tmpCode>
+    </Item>
+    <Item>
+      <Name>Butter Chicken</Name>
+      <PrintName>Butter Chicken</PrintName>
+      <ParentGroup>Curries</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>320.00</SalePriceDU>
+      <PurcPrice>210.00</PurcPrice>
+      <MRP>350.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3020</tmpCode>
+    </Item>
+    <Item>
+      <Name>Butter Roti</Name>
+      <PrintName>Butter Roti</PrintName>
+      <ParentGroup>Roti</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>25.00</SalePriceDU>
+      <PurcPrice>10.00</PurcPrice>
+      <MRP>25.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3021</tmpCode>
+    </Item>
+    <Item>
+      <Name>Plain Roti</Name>
+      <PrintName>Plain Roti</PrintName>
+      <ParentGroup>Roti</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>15.00</SalePriceDU>
+      <PurcPrice>6.00</PurcPrice>
+      <MRP>15.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3022</tmpCode>
+    </Item>
+    <Item>
+      <Name>Butter Naan</Name>
+      <PrintName>Butter Naan</PrintName>
+      <ParentGroup>Roti</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>45.00</SalePriceDU>
+      <PurcPrice>20.00</PurcPrice>
+      <MRP>50.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3023</tmpCode>
+    </Item>
+    <Item>
+      <Name>Garlic Naan</Name>
+      <PrintName>Garlic Naan</PrintName>
+      <ParentGroup>Roti</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>55.00</SalePriceDU>
+      <PurcPrice>25.00</PurcPrice>
+      <MRP>60.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3024</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chowmin</Name>
+      <PrintName>Chowmin</PrintName>
+      <ParentGroup>Chinese</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>250.00</SalePriceDU>
+      <PurcPrice>250.00</PurcPrice>
+      <MRP>280.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3025</tmpCode>
+    </Item>
+    <Item>
+      <Name>Veg Hakka Noodles</Name>
+      <PrintName>Veg Hakka Noodles</PrintName>
+      <ParentGroup>Chinese</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>180.00</SalePriceDU>
+      <PurcPrice>110.00</PurcPrice>
+      <MRP>200.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3026</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Noodles</Name>
+      <PrintName>Chicken Noodles</PrintName>
+      <ParentGroup>Chinese</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>220.00</SalePriceDU>
+      <PurcPrice>140.00</PurcPrice>
+      <MRP>240.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3027</tmpCode>
+    </Item>
+    <Item>
+      <Name>Veg Manchurian</Name>
+      <PrintName>Veg Manchurian</PrintName>
+      <ParentGroup>Chinese</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>200.00</SalePriceDU>
+      <PurcPrice>120.00</PurcPrice>
+      <MRP>220.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3028</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chilli Chicken</Name>
+      <PrintName>Chilli Chicken</PrintName>
+      <ParentGroup>Chinese</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>280.00</SalePriceDU>
+      <PurcPrice>180.00</PurcPrice>
+      <MRP>310.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3029</tmpCode>
+    </Item>
+    <Item>
+      <Name>Veg Pizza</Name>
+      <PrintName>Veg Pizza</PrintName>
+      <ParentGroup>Pizza</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>180.00</SalePriceDU>
+      <PurcPrice>100.00</PurcPrice>
+      <MRP>200.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3030</tmpCode>
+    </Item>
+    <Item>
+      <Name>Cheese Margherita Pizza</Name>
+      <PrintName>Cheese Margherita Pizza</PrintName>
+      <ParentGroup>Pizza</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>220.00</SalePriceDU>
+      <PurcPrice>130.00</PurcPrice>
+      <MRP>240.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3031</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Pizza</Name>
+      <PrintName>Chicken Pizza</PrintName>
+      <ParentGroup>Pizza</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>280.00</SalePriceDU>
+      <PurcPrice>170.00</PurcPrice>
+      <MRP>310.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3032</tmpCode>
+    </Item>
+    <Item>
+      <Name>French Fries</Name>
+      <PrintName>French Fries</PrintName>
+      <ParentGroup>Snacks</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>110.00</SalePriceDU>
+      <PurcPrice>50.00</PurcPrice>
+      <MRP>120.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3033</tmpCode>
+    </Item>
+    <Item>
+      <Name>Veg Burger</Name>
+      <PrintName>Veg Burger</PrintName>
+      <ParentGroup>Snacks</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>90.00</SalePriceDU>
+      <PurcPrice>45.00</PurcPrice>
+      <MRP>100.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3034</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chicken Burger</Name>
+      <PrintName>Chicken Burger</PrintName>
+      <ParentGroup>Snacks</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>140.00</SalePriceDU>
+      <PurcPrice>80.00</PurcPrice>
+      <MRP>160.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3035</tmpCode>
+    </Item>
+    <Item>
+      <Name>Pepsi</Name>
+      <PrintName>Pepsi</PrintName>
+      <ParentGroup>Drinks</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>15.00</SalePriceDU>
+      <PurcPrice>15.00</PurcPrice>
+      <MRP>15.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3036</tmpCode>
+    </Item>
+    <Item>
+      <Name>Pepsi Cold Drink (300ml)</Name>
+      <PrintName>Pepsi Cold Drink (300ml)</PrintName>
+      <ParentGroup>Drinks</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>40.00</SalePriceDU>
+      <PurcPrice>25.00</PurcPrice>
+      <MRP>40.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3037</tmpCode>
+    </Item>
+    <Item>
+      <Name>Pepsi Cold Drink (750ml)</Name>
+      <PrintName>Pepsi Cold Drink (750ml)</PrintName>
+      <ParentGroup>Drinks</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>80.00</SalePriceDU>
+      <PurcPrice>50.00</PurcPrice>
+      <MRP>80.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3038</tmpCode>
+    </Item>
+    <Item>
+      <Name>Lemon Soda</Name>
+      <PrintName>Lemon Soda</PrintName>
+      <ParentGroup>Drinks</ParentGroup>
+      <MainUnit>Glass</MainUnit>
+      <SalePriceDU>50.00</SalePriceDU>
+      <PurcPrice>20.00</PurcPrice>
+      <MRP>50.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3039</tmpCode>
+    </Item>
+    <Item>
+      <Name>Masala Chai</Name>
+      <PrintName>Masala Chai</PrintName>
+      <ParentGroup>Drinks</ParentGroup>
+      <MainUnit>Cup</MainUnit>
+      <SalePriceDU>20.00</SalePriceDU>
+      <PurcPrice>8.00</PurcPrice>
+      <MRP>20.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3040</tmpCode>
+    </Item>
+    <Item>
+      <Name>Cold Coffee</Name>
+      <PrintName>Cold Coffee</PrintName>
+      <ParentGroup>Drinks</ParentGroup>
+      <MainUnit>Glass</MainUnit>
+      <SalePriceDU>90.00</SalePriceDU>
+      <PurcPrice>40.00</PurcPrice>
+      <MRP>100.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3041</tmpCode>
+    </Item>
+    <Item>
+      <Name>Mineral Water (1L)</Name>
+      <PrintName>Mineral Water (1L)</PrintName>
+      <ParentGroup>Drinks</ParentGroup>
+      <MainUnit>Pcs.</MainUnit>
+      <SalePriceDU>20.00</SalePriceDU>
+      <PurcPrice>12.00</PurcPrice>
+      <MRP>20.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3042</tmpCode>
+    </Item>
+    <Item>
+      <Name>Ice Cream</Name>
+      <PrintName>Ice Cream</PrintName>
+      <ParentGroup>Ice Cream</ParentGroup>
+      <MainUnit>Cup</MainUnit>
+      <SalePriceDU>15.00</SalePriceDU>
+      <PurcPrice>12.00</PurcPrice>
+      <MRP>15.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3043</tmpCode>
+    </Item>
+    <Item>
+      <Name>Vanilla Ice Cream (Single Scoop)</Name>
+      <PrintName>Vanilla Ice Cream (Single Scoop)</PrintName>
+      <ParentGroup>Ice Cream</ParentGroup>
+      <MainUnit>Cup</MainUnit>
+      <SalePriceDU>30.00</SalePriceDU>
+      <PurcPrice>15.00</PurcPrice>
+      <MRP>30.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3044</tmpCode>
+    </Item>
+    <Item>
+      <Name>Vanilla Ice Cream (Medium)</Name>
+      <PrintName>Vanilla Ice Cream (Medium)</PrintName>
+      <ParentGroup>Ice Cream</ParentGroup>
+      <MainUnit>Cup</MainUnit>
+      <SalePriceDU>50.00</SalePriceDU>
+      <PurcPrice>25.00</PurcPrice>
+      <MRP>50.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3045</tmpCode>
+    </Item>
+    <Item>
+      <Name>Vanilla Ice Cream (Double Scoop)</Name>
+      <PrintName>Vanilla Ice Cream (Double Scoop)</PrintName>
+      <ParentGroup>Ice Cream</ParentGroup>
+      <MainUnit>Cup</MainUnit>
+      <SalePriceDU>80.00</SalePriceDU>
+      <PurcPrice>40.00</PurcPrice>
+      <MRP>80.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3046</tmpCode>
+    </Item>
+    <Item>
+      <Name>Chocolate Sundae Ice Cream</Name>
+      <PrintName>Chocolate Sundae Ice Cream</PrintName>
+      <ParentGroup>Ice Cream</ParentGroup>
+      <MainUnit>Cup</MainUnit>
+      <SalePriceDU>70.00</SalePriceDU>
+      <PurcPrice>35.00</PurcPrice>
+      <MRP>80.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3047</tmpCode>
+    </Item>
+    <Item>
+      <Name>Gulab Jamun (2 Pcs)</Name>
+      <PrintName>Gulab Jamun (2 Pcs)</PrintName>
+      <ParentGroup>Desserts</ParentGroup>
+      <MainUnit>Plate</MainUnit>
+      <SalePriceDU>60.00</SalePriceDU>
+      <PurcPrice>25.00</PurcPrice>
+      <MRP>70.00</MRP>
+      <TaxCategory>GST 5%</TaxCategory>
+      <ItemTaxCategory>GST 5%</ItemTaxCategory>
+      <tmpCode>3048</tmpCode>
+    </Item>
+  </Items>
+  <MaterialCenter>
+    <MC>
+      <Name>Main Store</Name>
+      <tmpCode>1</tmpCode>
+    </MC>
+  </MaterialCenter>
+  <Version>
+    <MajorVer>21</MajorVer>
+    <MinorVer>0</MinorVer>
+    <RevisionNo>14.7</RevisionNo>
+  </Version>
+</BusyData>

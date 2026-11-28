@@ -1,0 +1,45 @@
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+*.env
+backend/.env
+backend/busy-middleware/.env
+
+# Project-specific dependencies
+backend/vendor/
+frontend/node_modules/
+
+# Runtime data, logs, and rate limit cache
+logs/
+**/logs/
+storage/logs/
+*.log
+backend/storage/cache/rate_limit/
+storage/cache/
+
+# Build and generated output
+dist/
+dist-ssr/
+build/
+coverage/
+
+# Local databases and temporary files
+*.sqlite
+*.sqlite3
+*.db
+*.tmp
+*.temp
+
+# Editor and operating-system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.sw?

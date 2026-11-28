@@ -1,0 +1,89 @@
+/* ChefLoader.css
+   Mapped to project theme tokens from src/styles/index.css (dark & light modes). */
+.chef-loader {
+  /* Light theme (default) */
+  --cl-bg: rgb(var(--bg-primary, 241 245 249));          /* slate-100 (#f1f5f9) */
+  --cl-line: rgb(var(--text-primary, 15 23 42));         /* slate-900 (#0f172a) */
+  --cl-accent: rgb(var(--brand-primary, 234 88 12));     /* orange-600 (#ea580c) */
+  --cl-muted: rgb(var(--text-muted, 100 116 139));       /* slate-500 (#64748b) */
+
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--cl-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 24px;
+}
+
+/* Dark theme overrides */
+:is(.dark, html.dark, [data-theme="dark"]) .chef-loader {
+  --cl-bg: rgb(var(--bg-primary, 2 6 23));               /* slate-950 (#020617) */
+  --cl-line: rgb(var(--text-primary, 248 250 252));      /* slate-50 (#f8fafc) */
+  --cl-accent: rgb(var(--brand-primary-light, 251 146 60)); /* orange-400 (#fb923c) */
+  --cl-muted: rgb(var(--text-muted, 100 116 139));       /* slate-500 (#64748b) */
+}
+
+.chef-loader--full {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+.chef-loader--inline {
+  min-height: 320px;
+  background: transparent;
+}
+
+.chef-loader__ring {
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--cl-line) 8%, transparent);
+  pointer-events: none;
+}
+.chef-loader__ring--a { width: min(760px, 130vw); }
+.chef-loader__ring--b { width: min(1100px, 190vw); border-color: color-mix(in srgb, var(--cl-line) 5%, transparent); }
+
+.chef-loader__svg {
+  position: relative;
+  width: min(440px, 84vw);
+  max-width: 100%;
+  height: auto;
+}
+
+.cl-l { fill: var(--cl-bg); stroke: var(--cl-line); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.cl-n { fill: none; stroke: var(--cl-line); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.cl-a { fill: none; stroke: var(--cl-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.cl-thin { stroke-width: 2; }
+.cl-eye { fill: var(--cl-line); }
+.cl-accent-stroke { stroke: var(--cl-accent); }
+
+.cl-pan  { animation: cl-flick 2.2s ease-in-out infinite; transform-origin: 246px 217px; }
+.cl-food { animation: cl-hop 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.cl-bob  { animation: cl-bob 2.2s ease-in-out infinite; }
+.cl-dash { stroke: var(--cl-muted); stroke-dasharray: 6 6; animation: cl-wave 2.2s linear infinite; }
+
+@keyframes cl-flick { 0%,10%,40%,100% { transform: rotate(0); } 22% { transform: rotate(-13deg); } 30% { transform: rotate(4deg); } }
+@keyframes cl-hop   { 0%,20% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-84px) rotate(200deg); } 80%,100% { transform: translateY(0) rotate(360deg); } }
+@keyframes cl-bob   { 0%,100% { transform: translateY(0); } 25% { transform: translateY(3px); } }
+@keyframes cl-wave  { 0%,100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: -12; } }
+
+@media (max-width: 640px) {
+  .chef-loader {
+    padding: 16px;
+  }
+  .chef-loader--inline {
+    min-height: 220px;
+  }
+  .chef-loader--inline .chef-loader__svg {
+    width: min(300px, 78vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cl-pan, .cl-food, .cl-bob, .cl-dash { animation: none; }
+}
